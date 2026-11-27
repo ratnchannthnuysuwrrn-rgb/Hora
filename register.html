@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบลงทะเบียนนักศึกษาใหม่</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <h1>ระบบลงทะเบียน<span class="highlight">นักศึกษาใหม่</span></h1>
+        <p>กรุณากรอกข้อมูลให้ครบถ้วนและถูกต้อง เพื่อใช้ในการลงทะเบียนเข้าศึกษาต่อ</p>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <form>
+
+                <fieldset>
+                    <legend>หมวดที่ 1: ข้อมูลการเข้าสู่ระบบ</legend>
+
+                    <div class="form-group">
+                        <label for="username">ชื่อผู้ใช้ (Username): <span class="required">*</span></label>
+                        <input type="text" id="username" name="username" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">รหัสผ่าน (Password): <span class="required">*</span></label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>หมวดที่ 2: ข้อมูลส่วนตัว</legend>
+
+                    <div class="form-group">
+                        <label for="fullname">ชื่อ-นามสกุล:</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="เช่น นายสมชาย ใจดี">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">อีเมล:</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="birthdate">วัน/เดือน/ปีเกิด:</label>
+                        <input type="date" id="birthdate" name="birthdate">
+                    </div>
+
+                    <div class="form-group">
+                        <span class="group-title">เพศ:</span>
+                        <div class="option-row">
+                            <input type="radio" id="gender_male" name="gender" value="male">
+                            <label for="gender_male">ชาย</label>
+
+                            <input type="radio" id="gender_female" name="gender" value="female">
+                            <label for="gender_female">หญิง</label>
+
+                            <input type="radio" id="gender_other" name="gender" value="other">
+                            <label for="gender_other">อื่นๆ</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>หมวดที่ 3: ข้อมูลการศึกษา</legend>
+
+                    <div class="form-group">
+                        <label for="level">ระดับชั้น:</label>
+                        <select id="level" name="level">
+                            <option value="pvc1">ปวช.1</option>
+                            <option value="pvc2">ปวช.2</option>
+                            <option value="pvc3">ปวช.3</option>
+                            <option value="pvs1">ปวส.1</option>
+                            <option value="pvs2">ปวส.2</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <span class="group-title">ความสนใจเพิ่มเติม:</span>
+                        <div class="option-row">
+                            <input type="checkbox" id="interest_web" name="interest" value="web_design">
+                            <label for="interest_web">Web Design</label>
+
+                            <input type="checkbox" id="interest_db" name="interest" value="database">
+                            <label for="interest_db">Database</label>
+
+                            <input type="checkbox" id="interest_code" name="interest" value="coding">
+                            <label for="interest_code">Coding</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">ที่อยู่ปัจจุบัน:</label>
+                        <textarea id="address" name="address" rows="4" cols="50"></textarea>
+                    </div>
+                </fieldset>
+
+                <div class="button-row">
+                    <button type="submit" class="btn-submit">ลงทะเบียน</button>
+                    <button type="reset" class="btn-reset">ล้างข้อมูล</button>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+    <footer id="main-footer">
+        <p>&copy; 2026 แผนกวิชาเทคโนโลยีสารสนเทศ วิทยาลัยเทคนิคสุราษฎร์ธานี</p>
+    </footer>
+
+</body>
+</html>
